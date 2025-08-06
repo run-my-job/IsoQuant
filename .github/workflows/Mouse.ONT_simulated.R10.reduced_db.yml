@@ -1,9 +1,9 @@
 name: Mouse ONT R10 simulated reduced annotation
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 3 * * 3'
+    - cron: '0 3 * * 3'
 
 env:
   RUN_NAME: Mouse.ONT_simulated.R10.reduced_db
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

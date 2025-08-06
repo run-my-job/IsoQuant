@@ -1,9 +1,9 @@
 name: Mouse ONT R9 simulated no annotation
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 3 * * 4'
+    - cron: '0 3 * * 4'
 
 env:
   RUN_NAME: Mouse.ONT_simulated.R9.no_gtf
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

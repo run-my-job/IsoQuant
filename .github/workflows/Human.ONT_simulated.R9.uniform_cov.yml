@@ -1,9 +1,9 @@
 name: Human ONT R9 simulated uniform coverage
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 5 * * 0'
+    - cron: '0 5 * * 0'
 
 env:
   RUN_NAME: Human.ONT_simulated.R9.uniform_cov
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

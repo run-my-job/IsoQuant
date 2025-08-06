@@ -1,9 +1,9 @@
 name: Mouse ONT R10 simulated uniform coverage
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 5 * * 4'
+    - cron: '0 5 * * 4'
 
 env:
   RUN_NAME: Mouse.ONT_simulated.R10.uniform_cov
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

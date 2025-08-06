@@ -1,9 +1,9 @@
 name: YAML tests
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 6 * * 3,6'
+    - cron: '0 6 * * 3,6'
 
 env:
   RUN_NAME: Resume_tests
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

@@ -1,7 +1,7 @@
 name: ILP PacBio single genes
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
 
 env:
   RUN_NAME: ILP.PB
@@ -16,8 +16,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

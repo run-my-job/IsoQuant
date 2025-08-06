@@ -1,9 +1,9 @@
 name: SIRVs simulated R10
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 12 * * 6'
+    - cron: '0 12 * * 6'
 
 env:
   RUN_NAME: SIRVs.simulated
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

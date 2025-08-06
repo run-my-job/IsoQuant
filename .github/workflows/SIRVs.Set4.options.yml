@@ -1,9 +1,9 @@
 name: SIRVs real ONT various options
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 21 * * 6'
+    - cron: '0 21 * * 6'
 
 env:
   RUN_NAME: SIRVs.Set4.R10.OPTS
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:

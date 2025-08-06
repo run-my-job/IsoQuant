@@ -1,9 +1,9 @@
 name: Human PacBio simulated uniform coverage
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   schedule:
-  - cron: '0 5 * * 2'
+    - cron: '0 5 * * 2'
 
 env:
   RUN_NAME: Human.PB_simulated.uniform_cov
@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   launch-runner:
-    runs-on:
-      labels: [isoquant]
+    runs-on: puzl-ubuntu-latest
     name: 'Running IsoQuant and QC'
 
     steps:
